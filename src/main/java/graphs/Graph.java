@@ -22,7 +22,22 @@ public final class Graph {
         }
     }
 
+    public void addEdge(String from, String to) {
+        addNode(from);
+        addNode(to);
+        adj.get(from).add(to);
+        adj.get(to).add(from);
+    }
+
     public List<String> nodes() {
         return new ArrayList<String>(adj.keySet());
+    }
+
+    public List<String> neighbors(String name) {
+        LinkedHashSet<String> found = adj.get(name);
+        if (found == null) {
+            return new ArrayList<String>();
+        }
+        return new ArrayList<String>(found);
     }
 }
