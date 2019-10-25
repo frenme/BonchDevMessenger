@@ -1,0 +1,17 @@
+name,country,population,area_km2,metro,coast
+Northport,Freedonia,880000,140,1,1
+Redhill,Freedonia,42000,36,0,0
+Lakeend,Freedonia,61000,48,0,1
+Highmarsh,Freedonia,25000,22,0,0
+Capeora,Solenne,760000,110,1,1
+Millford,Solenne,38000,28,0,0
+Stonebay,Solenne,940000,160,1,1
+Quietfield,Solenne,19000,18,0,0
+Ostbridge,Marvia,690000,125,1,0
+Pinedock,Marvia,47000,40,0,0
+Westcove,Marvia,810000,150,1,1
+Amberwell,Marvia,33000,26,0,0
+Kiteharbor,Lumina,720000,118,1,1
+Smallridge,Lumina,28000,24,0,0
+Graymarket,Lumina,540000,96,1,0
+Lowmeadow,Lumina,22000,20,0,0
