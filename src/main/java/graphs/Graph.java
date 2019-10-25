@@ -7,10 +7,16 @@ import java.util.List;
 import java.util.Map;
 
 public final class Graph {
+    private final boolean directed;
     private final Map<String, LinkedHashSet<String>> adj;
 
-    public Graph() {
+    public Graph(boolean directed) {
+        this.directed = directed;
         this.adj = new LinkedHashMap<String, LinkedHashSet<String>>();
+    }
+
+    public boolean isDirected() {
+        return directed;
     }
 
     public void addNode(String name) {
@@ -26,7 +32,9 @@ public final class Graph {
         addNode(from);
         addNode(to);
         adj.get(from).add(to);
-        adj.get(to).add(from);
+        if (!directed) {
+            adj.get(to).add(from);
+        }
     }
 
     public List<String> nodes() {
