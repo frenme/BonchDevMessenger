@@ -31,4 +31,24 @@ public final class Search {
         }
         return order;
     }
+
+    public static List<String> dfs(Graph graph, String start) {
+        if (!graph.nodes().contains(start)) {
+            throw new IllegalArgumentException("missing node");
+        }
+        List<String> order = new ArrayList<String>();
+        Set<String> seen = new HashSet<String>();
+        walk(graph, start, seen, order);
+        return order;
+    }
+
+    private static void walk(Graph graph, String node, Set<String> seen, List<String> order) {
+        seen.add(node);
+        order.add(node);
+        for (String next : graph.neighbors(node)) {
+            if (!seen.contains(next)) {
+                walk(graph, next, seen, order);
+            }
+        }
+    }
 }
