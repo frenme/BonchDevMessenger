@@ -71,7 +71,7 @@ public final class Search {
             }
         }
         if (!found) {
-            return Collections.singletonList(start);
+            return null;
         }
         List<String> path = new ArrayList<String>();
         String cursor = goal;
