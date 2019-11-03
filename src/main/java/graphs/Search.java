@@ -83,6 +83,30 @@ public final class Search {
         return path;
     }
 
+    public static List<List<String>> components(Graph graph) {
+        Graph view = graph;
+        if (graph.isDirected()) {
+            view = new Graph(false);
+            for (String node : graph.nodes()) {
+                view.addNode(node);
+                for (String next : graph.neighbors(node)) {
+                    view.addEdge(node, next);
+                }
+            }
+        }
+        List<List<String>> groups = new ArrayList<List<String>>();
+        Set<String> seen = new HashSet<String>();
+        for (String node : view.nodes()) {
+            if (seen.contains(node)) {
+                continue;
+            }
+            List<String> group = bfs(view, node);
+            seen.addAll(group);
+            groups.add(group);
+        }
+        return groups;
+    }
+
     private static void walk(Graph graph, String node, Set<String> seen, List<String> order) {
         seen.add(node);
         order.add(node);
