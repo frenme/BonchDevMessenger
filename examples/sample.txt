@@ -1,0 +1,8 @@
+undirected
+# small demo graph
+A B
+B C
+C D
+A D
+E F
+G

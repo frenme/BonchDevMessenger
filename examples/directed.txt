@@ -1,0 +1,5 @@
+directed
+A B
+B C
+C A
+D E
