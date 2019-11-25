@@ -28,3 +28,13 @@ def silhouette(frame, k, seed):
     labels = cluster_cities(frame, k, seed)
     columns = ["population", "area_km2", "metro", "coast"]
     return float(silhouette_score(frame[columns].values, labels))
+
+
+def inertia_curve(frame, ks, seed):
+    columns = ["population", "area_km2", "metro", "coast"]
+    values = []
+    for k in ks:
+        model = KMeans(n_clusters=k, random_state=seed, n_init=10)
+        model.fit(frame[columns].values)
+        values.append(float(model.inertia_))
+    return values
