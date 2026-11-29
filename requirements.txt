@@ -17,7 +17,7 @@ jupyter-core==4.4.0
 nbconvert==5.4.0
 nbformat==4.4.0
 jsonschema==2.6.0
-tornado==5.1.1
+tornado==6.6.1
 pyzmq==17.1.2
 traitlets==4.3.2
 Jinja2==2.10.1
