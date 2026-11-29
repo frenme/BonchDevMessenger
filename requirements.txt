@@ -23,7 +23,7 @@ traitlets==4.3.2
 Jinja2==2.10.1
 MarkupSafe==1.1.1
 Pygments==2.3.1
-mistune==0.8.4
+mistune==3.3.4
 bleach==2.1.4
 html5lib==1.0.1
 webencodings==0.5.1
