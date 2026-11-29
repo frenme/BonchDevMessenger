@@ -45,4 +45,4 @@ backcall==0.1.0
 parso==0.3.1
 jedi==0.13.2
 appnope==0.1.0
-setuptools==40.6.2
+setuptools==84.1.0
